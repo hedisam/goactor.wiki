@@ -49,6 +49,8 @@ func echo(actor *goactor.Actor) {
 ```
 So given the actor function, echo, we use the Spawn function to start an isolated actor. The spawned actor is just the echo function, and it will be alive and running as long as the echo function has not returned.
 
+#### Details
+
 _[*1]_ `goactor.Spawn` takes two parameters, the first is our actor func, and the second one is a `mailbox builder` which we will talk about it later. It returns a `PID` (process identifier) which is used to send messages to the actor.
 
 _[*2]_ `goactor.Send` takes two parameters as well, the target actor's PID and the message to send. It returns an error in case of a disposed mailbox (which happens when the actor is no longer alive), or due to a mailbox's push timeout which you can set using a mailbox builder when you spawn your actor.
