@@ -1,4 +1,4 @@
-## How to use it?
+#### The same first example from the README but with details
 To spawn a process, we need a function which we'd like to call it Actor function since it needs to have the signature of `goactor.ActorFunc` that looks like this:
 ```golang
 type ActorFunc func(actor *Actor)
